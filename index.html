@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Heroes - Next Generation Agency</title>
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+    
+    <!-- Premium Ambient Background -->
+    <div class="ambient-bg">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="ambient-noise"></div>
+    </div>
+
+    <!-- 1. Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-dot"></div>
+                Digital Heroes
+            </a>
+            <div class="nav-links">
+                <a href="#services">Services</a>
+                <a href="#work">Case Studies</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-secondary">Sign In</a>
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section (2-Column) -->
+    <section class="hero">
+        <div class="container hero-container">
+            <!-- Left Side: Copy -->
+            <div class="hero-content animate-up">
+                <div class="trust-badge">
+                    <i class="fa-solid fa-bolt"></i> Elite Engineering & Design
+                </div>
+                <h1>Architecting the future of software.</h1>
+                <p>We are a premium digital agency building high-performance SaaS platforms and AI applications for ambitious teams worldwide.</p>
+                <div class="hero-cta-group">
+                    <a href="#contact" class="btn btn-primary">Start a Project</a>
+                    <a href="#work" class="btn btn-secondary">View Case Studies</a>
+                </div>
+            </div>
+            
+            <!-- Right Side: Interactive Dashboard Illustration -->
+            <div class="hero-illustration animate-up delay-100">
+                <div class="dashboard-mockup" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-perspective="1000" data-tilt-glare data-tilt-max-glare="0.1">
+                    <div class="dash-header">
+                        <div class="dash-dot" style="background:#EF4444"></div>
+                        <div class="dash-dot" style="background:#F59E0B"></div>
+                        <div class="dash-dot" style="background:#10B981"></div>
+                    </div>
+                    <div class="dash-body">
+                        <div class="dash-sidebar">
+                            <div class="dash-item" style="background:var(--color-primary-blue)"></div>
+                            <div class="dash-item"></div>
+                            <div class="dash-item"></div>
+                            <div class="dash-item"></div>
+                        </div>
+                        <div class="dash-main">
+                            <div class="dash-stats">
+                                <div class="dash-stat-box">
+                                    <div class="bar short"></div>
+                                    <div class="bar"></div>
+                                </div>
+                                <div class="dash-stat-box">
+                                    <div class="bar" style="width: 80%; background:var(--color-secondary-purple)"></div>
+                                    <div class="bar"></div>
+                                </div>
+                            </div>
+                            <div class="dash-chart">
+                                <div class="chart-line"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Floating Metrics -->
+                <div class="floating-metric fm-1">
+                    <div class="fm-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                    <div class="fm-text">
+                        <h5>User Retention</h5>
+                        <p>+32.4% Q3</p>
+                    </div>
+                </div>
+                
+                <div class="floating-metric fm-2">
+                    <div class="fm-icon"><i class="fa-solid fa-server"></i></div>
+                    <div class="fm-text">
+                        <h5>System Status</h5>
+                        <p>99.99% Uptime</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Client Logos -->
+    <section class="client-logos">
+        <div class="container animate-up">
+            <p>POWERING NEXT-GENERATION COMPANIES</p>
+            <div class="logo-grid">
+                <i class="fa-brands fa-stripe"></i>
+                <i class="fa-brands fa-aws"></i>
+                <i class="fa-brands fa-figma"></i>
+                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-slack"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header text-center animate-up">
+                <h2>Engineering Excellence</h2>
+                <p>Full-cycle product development from architecture to deployment.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card animate-up" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
+                    <div class="card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h4>Product Design</h4>
+                    <p>World-class UI/UX design focusing on minimalism, conversion, and intuitive user experiences.</p>
+                </div>
+                <div class="card animate-up delay-100" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
+                    <div class="card-icon"><i class="fa-solid fa-code-commit"></i></div>
+                    <h4>Frontend Engineering</h4>
+                    <p>High-performance React and Next.js applications built for scale and speed.</p>
+                </div>
+                <div class="card animate-up delay-200" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
+                    <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                    <h4>Backend & Cloud</h4>
+                    <p>Robust serverless architectures and API development utilizing AWS and Vercel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Case Studies -->
+    <section class="case-studies section-padding" id="work">
+        <div class="container">
+            <div class="section-header text-center animate-up">
+                <h2>Selected Work</h2>
+                <p>Explore how we've helped ambitious companies scale.</p>
+            </div>
+            <div class="grid-3">
+                <div class="case-card animate-up" data-tilt data-tilt-max="3" data-tilt-speed="400">
+                    <div class="case-img">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800" alt="Fintech Project">
+                    </div>
+                    <div class="case-content">
+                        <span class="case-tag">Fintech App</span>
+                        <h4>Nova Financial</h4>
+                        <p>Redesigned the entire trading flow, increasing successful transactions by 40%.</p>
+                    </div>
+                </div>
+                <div class="case-card animate-up delay-100" data-tilt data-tilt-max="3" data-tilt-speed="400">
+                    <div class="case-img">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" alt="SaaS Dashboard">
+                    </div>
+                    <div class="case-content">
+                        <span class="case-tag">Enterprise SaaS</span>
+                        <h4>CloudScale Metrics</h4>
+                        <p>Built a high-frequency real-time dashboard capable of processing millions of events.</p>
+                    </div>
+                </div>
+                <div class="case-card animate-up delay-200" data-tilt data-tilt-max="3" data-tilt-speed="400">
+                    <div class="case-img">
+                        <img src="https://images.unsplash.com/photo-1555774698-0b77e0d5fac6?auto=format&fit=crop&q=80&w=800" alt="AI Tool">
+                    </div>
+                    <div class="case-content">
+                        <span class="case-tag">AI Application</span>
+                        <h4>Synthetix AI</h4>
+                        <p>Developed a natural language interface for complex database querying.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Statistics -->
+    <section class="statistics section-padding">
+        <div class="container">
+            <div class="stats-grid animate-up">
+                <div class="stat-item">
+                    <h3>20+</h3>
+                    <p>Enterprise Clients</p>
+                </div>
+                <div class="stat-item">
+                    <h3>$5B</h3>
+                    <p>Client Valuation</p>
+                </div>
+                <div class="stat-item">
+                    <h3>99.9%</h3>
+                    <p>Uptime Delivered</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100M+</h3>
+                    <p>API Requests/Day</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Testimonials -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header text-center animate-up">
+                <h2>Trusted by founders.</h2>
+            </div>
+            <div class="grid-3">
+                <div class="testimonial-card animate-up">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"Digital Heroes acts like an internal engineering team. Their code quality and design aesthetics are completely unmatched in the agency space."</p>
+                    <div class="author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>CEO, TechFlow</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-up delay-100">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"They completely rebuilt our legacy platform in under 3 months. Our customers have been raving about the new UI."</p>
+                    <div class="author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Sarah Jenkins</h4>
+                            <p>CTO, DataSync</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate-up delay-200">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="quote">"The only agency I trust with our product design. They deeply understand modern SaaS patterns and how to drive conversion."</p>
+                    <div class="author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>David Park</h4>
+                            <p>Founder, Lumina</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Pricing -->
+    <section class="pricing section-padding" id="pricing">
+        <div class="container">
+            <div class="pricing-header animate-up">
+                <h2>Simple, transparent pricing.</h2>
+                <p>No hidden fees. Pause or cancel anytime.</p>
+                <div class="pricing-toggle">
+                    <button class="active" id="btnMonthly">Monthly</button>
+                    <button id="btnYearly">Annually (Save 20%)</button>
+                </div>
+            </div>
+            <div class="grid-3">
+                <div class="pricing-card animate-up" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
+                    <h4>Design Only</h4>
+                    <p>Perfect for early-stage startups needing rapid prototyping and UI design.</p>
+                    <div class="price" id="priceDesign">$4,995<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Unlimited design requests</li>
+                        <li><i class="fa-solid fa-check"></i> 48-hour delivery</li>
+                        <li><i class="fa-solid fa-check"></i> Figma source files</li>
+                        <li><i class="fa-solid fa-check"></i> Web & Mobile UI</li>
+                    </ul>
+                    <button class="btn btn-secondary">Get Started</button>
+                </div>
+                <div class="pricing-card popular animate-up delay-100" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+                    <div class="popular-badge">Most Popular</div>
+                    <h4>Design + Engineering</h4>
+                    <p>Full stack team to design, build, and scale your application.</p>
+                    <div class="price" id="priceFull">$8,995<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Everything in Design</li>
+                        <li><i class="fa-solid fa-check"></i> React/Next.js Development</li>
+                        <li><i class="fa-solid fa-check"></i> API Integration</li>
+                        <li><i class="fa-solid fa-check"></i> QA & Testing</li>
+                    </ul>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+                <div class="pricing-card animate-up delay-200" data-tilt data-tilt-max="5" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.1">
+                    <h4>Enterprise</h4>
+                    <p>Dedicated squad for large-scale operations and legacy migrations.</p>
+                    <div class="price">Custom</div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-check"></i> Dedicated Project Manager</li>
+                        <li><i class="fa-solid fa-check"></i> SOC2 Compliance</li>
+                        <li><i class="fa-solid fa-check"></i> 24/7 Support SLA</li>
+                        <li><i class="fa-solid fa-check"></i> Custom Architecture</li>
+                    </ul>
+                    <button class="btn btn-secondary">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="faq section-padding" id="faq">
+        <div class="container faq-container animate-up">
+            <div class="section-header text-center">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question">How does the pause feature work? <i class="fa-solid fa-plus"></i></button>
+                <div class="faq-answer">
+                    <p>Billing cycles are based on a 31-day period. If you use 15 days and pause your subscription, you'll have 16 days of service remaining to use anytime in the future.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Who will be working on my project? <i class="fa-solid fa-plus"></i></button>
+                <div class="faq-answer">
+                    <p>You will work directly with our senior founders and lead engineers. We do not outsource or use junior developers.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">What tech stack do you use? <i class="fa-solid fa-plus"></i></button>
+                <div class="faq-answer">
+                    <p>We specialize in modern web technologies including React, Next.js, TypeScript, Tailwind CSS, Node.js, and serverless infrastructure on AWS and Vercel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Contact CTA -->
+    <section class="cta-section section-padding" id="contact">
+        <div class="container">
+            <div class="cta-box animate-up">
+                <h2>Ready to scale your product?</h2>
+                <p>Join the innovative companies building the future with Digital Heroes.</p>
+                <a href="#" class="btn btn-cta">Start your project today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid animate-up">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-dot"></div>
+                        Digital Heroes
+                    </div>
+                    <p class="footer-text">Designing and building the future of software, one pixel at a time.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Product Design</a></li>
+                        <li><a href="#">Web Engineering</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">SaaS Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom animate-up delay-100">
+                <p>&copy; 2026 Digital Heroes Inc. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" style="margin-left: 16px;"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" style="margin-left: 16px;"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" style="margin-left: 16px;"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 3D Tilt Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js?v=10"></script>
+</body>
+</html>
